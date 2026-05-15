@@ -1,0 +1,20 @@
+# Environment variables — NEVER commit these
+.env
+
+# Runtime data files
+memory.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
